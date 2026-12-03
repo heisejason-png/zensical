@@ -83,3 +83,4 @@ organizations, with options for confidential collaboration and continuity
 planning. Spark Community opens to individuals on November 5.
 
 Both are optional. Zensical remains MIT-licensed and free forever.
+Created by heisejason-png Giters https://Shanazelstar.atlassian.net Owned by Jason Scott Heise
